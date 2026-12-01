@@ -10,7 +10,7 @@ I'm completing a Master of Analytics at UC Berkeley (IEOR). Last year, I graduat
 
 ## Portfolio
 
-- [Fleurine Jaegler - Portfolio]
+- [Fleurine Jaegler - Portfolio](https://fleurinejaegler.github.io/Portfolio/)
 
 ## Connect with Me
 
