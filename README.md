@@ -31,6 +31,7 @@ I'm completing a Master of Analytics at UC Berkeley (IEOR). Last year, I graduat
 
 ## Hackathons
 
+- [**North Pole Voice Agent**, 1Password Hackathon, December 2026](https://github.com/fleurinejaegler/santa-elf): a voice-driven Christmas elf that helps you pick a gift, compares authorized prices and the best places to buy, times the order before a deadline, and prepares a cart for you to validate, with Grok powering the recommendations and voice and 1Password keeping every secret out of the code.
 - [**Campus Copilot**, SpaceX AI Hackathon, November 2026](https://github.com/fleurinejaegler/Campus-Copilot): application automating daily tasks for students (to-do lists, study sessions, calendar, job recruiting) using plural Grok bots
 - [**Know Your Building**, Mistral AI × Elastic Hackathon, November 2026](https://github.com/fleurinejaegler/Hackathon_MistralAI) : tenant tool over San Francisco open data
 - [**DrozyAI**, ASUS Local AI Hackathon, October 2026](https://github.com/fleurinejaegler/DrozyAI) : on-device driver-safety system, 513 ms time-to-alert
